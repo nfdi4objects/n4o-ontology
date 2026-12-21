@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this resource using the metadata below. Specify the version
+  or commit used and, where applicable, the individual resource
+  (ontology, data model, field catalogue, Pathbuilder template or RDF
+  example dataset). Use the version-specific DOI if one is available.
+title: "NFDI4Objects – N4O Objects Ontology, Object Biography and Minimal Dataset"
+type: dataset
+authors:
+  - family-names: Wagner
+    given-names: Sarah
+    affiliation: Friedrich-Alexander-Universität Erlangen-Nürnberg
+  - family-names: Gerber
+    given-names: Anja
+    affiliation: Klassik Stiftung Weimar
+  - family-names: Görz
+    given-names: Günther
+repository-code: "https://github.com/nfdi4objects/n4o-ontology"
+url: "https://github.com/nfdi4objects/n4o-ontology"
+license: CC-BY-NC-SA-4.0
+abstract: >-
+  A CIDOC CRM-based application ontology, object biography and minimal
+  dataset models, WissKI Pathbuilder templates, field catalogue and RDF
+  example data developed in the context of NFDI4Objects to support
+  cross-disciplinary integration and reuse of cultural heritage data.
+keywords:
+  - NFDI4Objects
+  - CIDOC CRM
+  - object biography
+  - cultural heritage
+  - semantic data modelling
+  - WissKI
+  - RDF
+# Add version, date-released and doi after the release has been confirmed.
