@@ -10,8 +10,7 @@ Um die Transparenz und Nachnutzbarkeit des Objektbiografie-Datenmodells zu gewä
 Inhalte des Repositorys
 
 - die N4O Objects Ontology in OWL
-- WissKI Pathbuilder Templates mit dem Datenmodell der Objektbiografie bzw. Object Biography & Minimaldatensatz bzw. Minimal Dataset in XML
-- Eine tabellarische Dokumentation des Objektbiografie-Datenmodells (Feldkatalog) im XLSX- und CSV-Format mit Feldbezeichnungen, Beispielwerten, semantischen Pfaden, Kardinalitäten, WissKI Field IDs und weiteren technischen Angaben.
+- WissKI Pathbuilder Templates mit dem Datenmodell der Objektbiografie bzw. Object Biography & Minimaldatensatz bzw. Minimal Dataset in XML sowie eine tabellarische Dokumentation des Objektbiografie-Datenmodells (Feldkatalog) im XLSX- und CSV-Format mit Feldbezeichnungen, Beispielwerten, semantischen Pfaden, Kardinalitäten, WissKI Field IDs und weiteren technischen Angaben.
 - Einen RDF-Export aus dem Triplestore (GraphDB) der WissKI-Entwicklungsinstanz mit den im Rahmen der Use Cases erfassten Objektbiografien als Anwendungsbeispiele für die semantischen Modellierungsmuster.
 - Folien mit Erläuterungen zur Ontologie- und Datenmodellentwicklung
 
@@ -34,7 +33,7 @@ Dies umfasst insbesondere:
 
 - die N4O Objects Ontology,
 - die Datenmodelle Object Biography und Minimal Dataset,
-- die WissKI Pathbuilder Templates,
+- die WissKI Pathbuilder Templates und korrespondierender Feldkatalog für das Datenmodell Objektbiografien,
 - die tabellarischen Datenmodelldokumentationen,
 - die zur Veranschaulichung der Modellierungsmuster bereitgestellten RDF-Beispieldaten, soweit die entsprechenden Rechte vorliegen,
 - die begleitenden Dokumentationsmaterialien.
